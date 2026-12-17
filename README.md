@@ -27,3 +27,4 @@ Awesome people create awesome things for this awesome runtime.
 ### Plugins
 
 - [mise-ende](https://codeberg.org/dannyfritz/mise-ende)
+- [yt-dlp](https://github.com/theende/yt-dlp-ende)
